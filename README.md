@@ -4,10 +4,10 @@ App para Android y guía de uso del celular.
 
 ## Descargar
 
-- **App para Android:** [RelevamientoIluminacion.apk](https://github.com/Matthew1518/relevamiento-descargas/releases/latest/download/RelevamientoIluminacion.apk)
-- **Guía de uso del celular (PDF):** [Guia-de-uso-Celular.pdf](https://github.com/Matthew1518/relevamiento-descargas/releases/latest/download/Guia-de-uso-Celular.pdf)
+- **App para Android:** [RelevamientoIluminacion.apk](https://github.com/Matthew1518/relevamiento-descargas/raw/main/RelevamientoIluminacion.apk)
+- **Guía de uso del celular (PDF):** [Guia-de-uso-Celular.pdf](https://github.com/Matthew1518/relevamiento-descargas/raw/main/Guia-de-uso-Celular.pdf)
 
-Los enlaces descargan siempre la última versión.
+Los enlaces descargan siempre la última versión (hoy, la 2.10.1).
 
 ## Cómo instalar la app
 
